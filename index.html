@@ -1,11 +1,421 @@
-<html>
-    <head> 
-        <title>Primeira Página com Bootstrap</title>
-    </head>
-    <body>
-       <h1>Primeira página usando HTML com Bootstrap</h1>
-       <p>O Bootstrap é um framework de desenvolvimento front-end que facilita a criação de sites e aplicações web modernos, responsivos e visualmente organizados.
-<br>
-Ele oferece componentes prontos, estilos CSS e recursos JavaScript que ajudam você a desenvolver interfaces sem precisar criar tudo do zero.</p>
-    </body>
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meio Ambiente</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="tema-amb" data-bs-spy="scroll" data-bs-target="#menuNav" data-bs-smooth-scroll="true" tabindex="0">
+    <div class="alert alert-dismissible fade show topbar mb-0 rounded-0 text-center" role="alert"><strong>Você
+            sabia?</strong> Cerca de 30% da superfície da Terra é coberta por florestas.
+        <button type="button" class="btn-close btn-sm" data-bs-dismiss="alert" aria-label="Fechar"></button>
+    </div>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio"><b>Meio Ambiente</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto" id="menuNav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link link-sobre" href="#sobre">Sobre</a></li>
+                    <li class="nav-item dropdown explorar-menu">
+                        <button class="nav-link dropdown-toggle explorar-link" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Explorar</button>
+                        <ul class="dropdown-menu explorar-dropdown">
+                            <li><a class="dropdown-item" href="#cards"><span><strong>Destaques</strong><small>Conheça os
+                                            pilares da natureza</small></span></a></li>
+                            <li><a class="dropdown-item" href="#galeria"><span><strong>Galeria</strong><small>Explore
+                                            paisagens naturais</small></span></a></li>
+                            <li><a class="dropdown-item" href="#detalhes"><span><strong>Ameaças e
+                                            biomas</strong><small>Entenda o que precisamos proteger</small></span></a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+                <button class="btn btn-acc" type="button" data-bs-toggle="offcanvas" data-bs-target="#lateral"
+                    aria-controls="lateral">Fatos rápidos</button>
+            </div>
+        </div>
+    </nav>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="lateral" aria-labelledby="lateralT">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="lateralT">Fatos rápidos</h5><button type="button" class="btn-close"
+                data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <p class="facts-intro">A natureza não é apenas o lugar onde vivemos: ela mantém as condições necessárias
+                para toda forma de vida.</p>
+            <ul class="list-group list-group-flush mb-3 facts-list">
+                <li class="list-group-item bg-transparent"><strong>As florestas ajudam a regular o clima:</strong>
+                    absorvem gás carbônico, armazenam carbono e liberam umidade que participa do ciclo da água.</li>
+                <li class="list-group-item bg-transparent"><strong>As áreas úmidas funcionam como filtros
+                        naturais:</strong> ajudam a reter sedimentos e algumas impurezas da água, além de reduzir
+                    impactos de enchentes.</li>
+                <li class="list-group-item bg-transparent"><strong>Os polinizadores tornam a produção de alimentos
+                        possível:</strong> abelhas, borboletas e outros animais transportam pólen e ajudam muitas
+                    plantas a produzir frutos e sementes.</li>
+                <li class="list-group-item bg-transparent"><strong>Um solo saudável está cheio de vida:</strong> fungos,
+                    bactérias e pequenos organismos reciclam nutrientes e ajudam as plantas a crescer.</li>
+            </ul><button class="btn btn-acc w-100" data-bs-dismiss="offcanvas">Entendi</button>
+        </div>
+    </div>
+    <header class="hero hero-1" id="inicio">
+        <div class="container hero-in">
+            <h1>Meio ambiente:<br>a casa de todos nós</h1>
+            <p class="lead">Ar, água, solo, plantas e animais formam um sistema em equilíbrio. Entender como ele
+                funciona é o primeiro passo para protegê-lo.</p>
+            <div class="hero-actions"><button class="btn btn-acc btn-lg" data-bs-toggle="modal"
+                    data-bs-target="#mHero">Ver curiosidade</button></div>
+        </div>
+    </header>
+    <section class="stats">
+        <div class="container">
+            <div class="row g-0 painel">
+                <div class="col-6 col-md-3 stat"><strong>71%</strong><span>A água cobre quase três quartos da superfície
+                        do nosso planeta.</span></div>
+                <div class="col-6 col-md-3 stat"><strong>60%</strong><span>O Brasil abriga cerca de 60% da maior
+                        floresta tropical do mundo.</span></div>
+                <div class="col-6 col-md-3 stat"><strong>3%</strong><span>Apenas uma pequena parcela da água da Terra é
+                        doce e própria para uso.</span></div>
+                <div class="col-6 col-md-3 stat"><strong>30%</strong><span>As florestas cobrem quase um terço das terras
+                        e abrigam grande biodiversidade.</span></div>
+            </div>
+        </div>
+    </section>
+    <section class="secao alt" id="sobre">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="foto-grande"><img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_Amazon_Rainforest.jpg?width=1200"
+                            alt="Vista aérea da Floresta Amazônica" loading="lazy" class=""
+                            onerror="this.remove()"><span class="tag-foto">Amazônia</span></div>
+                </div>
+                <div class="col-lg-6"><span class="eyebrow">Sobre</span>
+                    <h2 class="mt-2">Um sistema vivo em equilíbrio</h2>
+                    <p class="text-secondary my-3">Cada parte da natureza depende das outras: as florestas geram chuva,
+                        a chuva alimenta os rios e os rios sustentam a vida. Quando um elo se rompe, todo o conjunto
+                        sente.</p>
+                    <div class="row g-2 mb-4">
+                        <div class="col-6 check">Biodiversidade</div>
+                        <div class="col-6 check">Ciclo da água</div>
+                        <div class="col-6 check">Ar limpo</div>
+                        <div class="col-6 check">Solo fértil</div>
+                    </div>
+                    <button class="btn btn-acc btn-lg" data-bs-toggle="modal" data-bs-target="#mSobre">Ver
+                        curiosidade</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="secao" id="cards">
+        <div class="container">
+            <div class="sec-head">
+                <div><span class="eyebrow">Destaques</span>
+                    <h2>Pilares da natureza</h2>
+                </div>
+                <p class="text-secondary">Cada elemento natural cumpre um papel.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-foto h-100">
+                        <div class="foto"><img
+                                src="https://commons.wikimedia.org/wiki/Special:FilePath/Rainforest_canopy.jpg?width=800"
+                                alt="Florestas" loading="lazy" class="" onerror="this.remove()"></div>
+                        <div class="card-body"><small class="acc">Florestas</small>
+                            <h3 class="h4">Florestas</h3>
+                            <p class="text-secondary">Produzem oxigênio, guardam carbono e abrigam metade das espécies
+                                terrestres.</p><button class="btn btn-acc btn-sm mt-2" data-bs-toggle="modal"
+                                data-bs-target="#mC1">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-foto h-100">
+                        <div class="foto"><img
+                                src="https://commons.wikimedia.org/wiki/Special:FilePath/Iguazu_Falls_Cataratas_Argentina_Luca_Galuzzi_2005.jpg?width=800"
+                                alt="Rios e cachoeiras" loading="lazy" class="" onerror="this.remove()"></div>
+                        <div class="card-body"><small class="acc">Água</small>
+                            <h3 class="h4">Rios e cachoeiras</h3>
+                            <p class="text-secondary">Regulam o clima, matam a sede dos seres vivos e geram energia.</p>
+                            <button class="btn btn-acc btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#mC2">Saiba
+                                mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-foto h-100">
+                        <div class="foto"><img
+                                src="https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_jungle_from_above.jpg?width=800"
+                                alt="Vida em abundância" loading="lazy" class="" onerror="this.remove()"></div>
+                        <div class="card-body"><small class="acc">Biodiversidade</small>
+                            <h3 class="h4">Vida em abundância</h3>
+                            <p class="text-secondary">Milhões de espécies de plantas e animais se conectam em teias
+                                alimentares.</p><button class="btn btn-acc btn-sm mt-2" data-bs-toggle="modal"
+                                data-bs-target="#mC3">Saiba mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="secao" id="galeria">
+        <div class="container">
+            <div class="sec-head">
+                <div><span class="eyebrow">Galeria</span>
+                    <h2>Veja de perto</h2>
+                </div>
+                <div class="gallery-hint" aria-label="Deslize para ver mais imagens"><span>Deslize para explorar</span>
+                </div>
+            </div>
+            <div id="gal" class="carousel slide galeria-destaque" data-bs-ride="carousel">
+                <div class="carousel-indicators"><button type="button" data-bs-target="#gal" data-bs-slide-to="0"
+                        class=active aria-label="Slide 1"></button><button type="button" data-bs-target="#gal"
+                        data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#gal"
+                        data-bs-slide-to="2" aria-label="Slide 3"></button></div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active"><img
+                            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+                            alt="Floresta tropical vista de perto" loading="lazy" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Florestas</h3>
+                            <p>Os pulmões do planeta.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item"><img
+                            src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+                            alt="Cachoeira cercada por vegetação" loading="lazy" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Águas</h3>
+                            <p>Rios e cachoeiras regulam o clima.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item"><img
+                            src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+                            alt="Animais silvestres em seu habitat natural" loading="lazy" class="d-block w-100">
+                        <div class="carousel-caption">
+                            <h3>Biodiversidade</h3>
+                            <p>A vida se conecta em cada ecossistema.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#gal" data-bs-slide="prev"><span
+                        class="carousel-control-prev-icon" aria-hidden="true"></span><span
+                        class="visually-hidden">Anterior</span></button>
+                <button class="carousel-control-next" type="button" data-bs-target="#gal" data-bs-slide="next"><span
+                        class="carousel-control-next-icon" aria-hidden="true"></span><span
+                        class="visually-hidden">Próximo</span></button>
+            </div>
+        </div>
+    </section>
+    <section class="secao alt" id="detalhes">
+        <div class="container">
+            <div class="sec-head detalhes-head">
+                <div><span class="eyebrow">Entenda o cenário</span>
+                    <h2>A natureza precisa de proteção</h2>
+                </div>
+                <p class="text-secondary">Conheça algumas das ameaças aos ecossistemas e a importância dos biomas
+                    brasileiros.</p>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5">
+                    <div class="detalhes-card h-100">
+                        <div class="detalhes-card-head"><span class="eyebrow">Ameaças</span>
+                            <h3>O que coloca tudo em risco</h3>
+                            <p class="text-secondary mb-0">Ações que desequilibram os ambientes naturais.</p>
+                        </div>
+                        <div class="accordion" id="ameacas">
+                            <div class="accordion-item">
+                                <h4 class="accordion-header"><button class="accordion-button" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#ameacas0"
+                                        aria-expanded="true">Desmatamento</button></h4>
+                                <div id="ameacas0" class="accordion-collapse collapse show" data-bs-parent="#ameacas">
+                                    <div class="accordion-body text-secondary">A derrubada de florestas reduz a
+                                        biodiversidade, destrói habitats e aumenta as emissões de carbono.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h4 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#ameacas1"
+                                        aria-expanded="false">Poluição</button></h4>
+                                <div id="ameacas1" class="accordion-collapse collapse" data-bs-parent="#ameacas">
+                                    <div class="accordion-body text-secondary">Lixo, esgoto e substâncias tóxicas
+                                        contaminam o ar, os rios e o solo, prejudicando os seres vivos.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h4 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#ameacas2"
+                                        aria-expanded="false">Mudanças climáticas</button></h4>
+                                <div id="ameacas2" class="accordion-collapse collapse" data-bs-parent="#ameacas">
+                                    <div class="accordion-body text-secondary">O aumento da temperatura altera os
+                                        regimes de chuva, intensifica eventos extremos e ameaça espécies e comunidades.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="detalhes-card biomas-card h-100">
+                        <div class="detalhes-card-head"><span class="eyebrow">Biomas</span>
+                            <h3>Biomas brasileiros</h3>
+                            <p class="text-secondary mb-0">Cada bioma tem características únicas e precisa de
+                                estratégias próprias de conservação.</p>
+                        </div>
+                        <div class="biomas-lista">
+                            <article class="bioma bioma-linha">
+                                <div class="bioma-topo">
+                                    <div><span class="nome">Amazônia</span>
+                                        <p class="bioma-desc">Maior floresta tropical do planeta, essencial para a
+                                            biodiversidade e o equilíbrio climático.</p>
+                                    </div><strong class="pct">80%</strong>
+                                </div>
+                                <div class="progress" role="progressbar" aria-label="Valor ilustrativo da Amazônia"
+                                    aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width:80%"></div>
+                                </div>
+                            </article>
+                            <article class="bioma bioma-linha">
+                                <div class="bioma-topo">
+                                    <div><span class="nome">Cerrado</span>
+                                        <p class="bioma-desc">Abriga nascentes importantes e grande variedade de plantas
+                                            e animais.</p>
+                                    </div><strong class="pct">50%</strong>
+                                </div>
+                                <div class="progress" role="progressbar" aria-label="Valor ilustrativo do Cerrado"
+                                    aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width:50%"></div>
+                                </div>
+                            </article>
+                            <article class="bioma bioma-linha">
+                                <div class="bioma-topo">
+                                    <div><span class="nome">Mata Atlântica</span>
+                                        <p class="bioma-desc">Muito presente no litoral brasileiro, permanece em áreas
+                                            bastante fragmentadas.</p>
+                                    </div><strong class="pct">24%</strong>
+                                </div>
+                                <div class="progress" role="progressbar"
+                                    aria-label="Valor ilustrativo da Mata Atlântica" aria-valuenow="24"
+                                    aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width:24%"></div>
+                                </div>
+                            </article>
+                        </div>
+                        <p class="biomas-nota"><strong>Como ler os indicadores:</strong> cada barra tem sua própria
+                            escala de 0 a 100% e representa um bioma individualmente. Portanto, os valores não são
+                            partes de um mesmo total e não precisam somar 100%.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="citacao">
+        <div class="container">
+            <blockquote class="mb-0">Cuidar do ambiente é cuidar de quem vai viver nele depois de nós.</blockquote>
+        </div>
+    </section>
+    <div class="modal fade" id="mHero" tabindex="-1" aria-labelledby="mHeroT" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mHeroT">Curiosidade</h5><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">Uma árvore adulta pode absorver cerca de 22 kg de gás carbônico por ano. Plantar
+                    e preservar faz diferença!</div>
+                <div class="modal-footer"><button type="button" class="btn btn-acc"
+                        data-bs-dismiss="modal">Fechar</button></div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="mSobre" tabindex="-1" aria-labelledby="mSobreT" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mSobreT">Rios voadores</h5><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">A Amazônia “faz chover”: as árvores liberam vapor de água que forma massas de
+                    umidade, os chamados rios voadores, e levam chuva a outras regiões do Brasil.</div>
+                <div class="modal-footer"><button type="button" class="btn btn-acc"
+                        data-bs-dismiss="modal">Fechar</button></div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="mC1" tabindex="-1" aria-labelledby="mC1T" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mC1T">A rede da floresta</h5><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">Pesquisas indicam que árvores trocam nutrientes por meio de fungos no solo, uma
+                    rede apelidada de “internet da floresta”.</div>
+                <div class="modal-footer"><button type="button" class="btn btn-acc"
+                        data-bs-dismiss="modal">Fechar</button></div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="mC2" tabindex="-1" aria-labelledby="mC2T" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mC2T">Gigante dos rios</h5><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">O rio Amazonas despeja no oceano cerca de um quinto de toda a água doce que
+                    chega aos mares do planeta.</div>
+                <div class="modal-footer"><button type="button" class="btn btn-acc"
+                        data-bs-dismiss="modal">Fechar</button></div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="mC3" tabindex="-1" aria-labelledby="mC3T" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="mC3T">Campeão em vida</h5><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">O Brasil abriga cerca de 20% das espécies conhecidas do mundo, o que o torna o
+                    país de maior biodiversidade do planeta.</div>
+                <div class="modal-footer"><button type="button" class="btn btn-acc"
+                        data-bs-dismiss="modal">Fechar</button></div>
+            </div>
+        </div>
+    </div>
+    <footer class="rodape rodape-final">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="marca" href="#inicio">Meio ambiente</a>
+                    <p>Conhecimento e pequenas atitudes ajudam a construir um futuro melhor.</p>
+                </div>
+                <div class="footer-links">
+                    <span class="footer-label">Explore</span>
+                    <a href="#inicio">Início</a>
+                    <a class="link-sobre" href="#sobre">Sobre</a>
+                    <a href="sustentabilidade.html">Sustentabilidade</a>
+                </div>
+                <a class="footer-top" href="#inicio" aria-label="Voltar ao início">Voltar ao topo <span
+                        aria-hidden="true">↑</span></a>
+            </div>
+            <div class="footer-bottom"><span>Projeto educativo • 2026</span><span>Imagens: Wikimedia Commons</span>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
 </html>
